@@ -31,7 +31,8 @@ paths:
           required: true
           description: >-
             The name of the cocktail for which you want to get the recipe (e.g.,
-            martini)
+            martini). Spelling variants match: mai tai, old-fashioned, whisky
+            sour, piña colada, aperol spritz
           example: martini
       responses:
         '200':
