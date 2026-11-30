@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/cocktail?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [name] (required) - The name of the cocktail for which you want to get the recipe (e.g., martini) [maxLength: 100]
+/// * [name] (required) - The name of the cocktail for which you want to get the recipe (e.g., martini). Spelling variants match: mai tai, old-fashioned, whisky sour, piña colada, aperol spritz [maxLength: 100]
 class CocktailClient {
   final String apiKey;
   final String baseUrl;
