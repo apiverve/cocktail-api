@@ -77,29 +77,35 @@ class CocktailDataCocktailsItem {
   String? name;
   String? glass;
   String? category;
+  String? ibaCategory;
   List<CocktailDataCocktailsItemIngredientsItem>? ingredients;
+  String? garnish;
+  String? preparation;
   num? ingredientCount;
   String? estimatedStrength;
-  String? preparation;
 
   CocktailDataCocktailsItem({
     this.name,
     this.glass,
     this.category,
+    this.ibaCategory,
     this.ingredients,
+    this.garnish,
+    this.preparation,
     this.ingredientCount,
     this.estimatedStrength,
-    this.preparation,
   });
 
   factory CocktailDataCocktailsItem.fromJson(Map<String, dynamic> json) => CocktailDataCocktailsItem(
       name: json['name'],
       glass: json['glass'],
       category: json['category'],
+      ibaCategory: json['ibaCategory'],
       ingredients: (json['ingredients'] as List?)?.map((e) => CocktailDataCocktailsItemIngredientsItem.fromJson(e)).toList(),
+      garnish: json['garnish'],
+      preparation: json['preparation'],
       ingredientCount: json['ingredientCount'],
       estimatedStrength: json['estimatedStrength'],
-      preparation: json['preparation'],
     );
 }
 
@@ -107,17 +113,20 @@ class CocktailDataCocktailsItemIngredientsItem {
   String? unit;
   num? amount;
   String? ingredient;
+  num? amountOz;
 
   CocktailDataCocktailsItemIngredientsItem({
     this.unit,
     this.amount,
     this.ingredient,
+    this.amountOz,
   });
 
   factory CocktailDataCocktailsItemIngredientsItem.fromJson(Map<String, dynamic> json) => CocktailDataCocktailsItemIngredientsItem(
       unit: json['unit'],
       amount: json['amount'],
       ingredient: json['ingredient'],
+      amountOz: json['amountOz'],
     );
 }
 
