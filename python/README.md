@@ -101,127 +101,199 @@ print(result)
   "status": "ok",
   "error": null,
   "data": {
-    "count": 5,
+    "count": 6,
     "filteredOn": "name",
     "cocktails": [
       {
         "name": "Espresso Martini",
         "glass": "martini",
         "category": "After Dinner Cocktail",
+        "ibaCategory": "New Era Drinks",
         "ingredients": [
           {
             "unit": "cl",
             "amount": 5,
-            "ingredient": "Vodka"
+            "ingredient": "Vodka",
+            "amountOz": 1.69
+          },
+          {
+            "unit": "cl",
+            "amount": 3,
+            "ingredient": "Coffee liqueur",
+            "label": "Kahlúa",
+            "amountOz": 1.01
           },
           {
             "unit": "cl",
             "amount": 1,
-            "ingredient": "Coffee liqueur",
-            "label": "Kahlúa"
+            "ingredient": "Syrup",
+            "label": "Sugar syrup",
+            "amountOz": 0.34
           },
           {
-            "special": "Sugar syrup (according to individual preference of sweetness)"
-          },
-          {
-            "special": "1 short strong Espresso"
+            "special": "1 strong Espresso"
           }
         ],
+        "garnish": "3 coffee beans",
+        "preparation": "Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",
         "ingredientCount": 4,
-        "estimatedStrength": "medium",
-        "preparation": "Shake and strain into a chilled cocktail glass."
+        "estimatedStrength": "medium"
       },
       {
         "name": "Lemon Drop Martini",
         "glass": "martini",
         "category": "All Day Cocktail",
+        "ibaCategory": "Contemporary Classics",
         "ingredients": [
           {
             "unit": "cl",
-            "amount": 2.5,
+            "amount": 3,
             "ingredient": "Vodka",
-            "label": "Citron Vodka"
+            "amountOz": 1.01
           },
           {
             "unit": "cl",
             "amount": 2,
-            "ingredient": "Triple Sec"
+            "ingredient": "Triple Sec",
+            "amountOz": 0.68
           },
           {
             "unit": "cl",
             "amount": 1.5,
-            "ingredient": "Lemon juice"
+            "ingredient": "Lemon juice",
+            "amountOz": 0.51
           }
         ],
-        "garnish": "Lemon slice",
-        "preparation": "Shake and strain into a chilled cocktail glass rimmed with sugar."
+        "preparation": "Pour all ingredients into a shaker with ice. Shake well and strain into a chilled cocktail glass.",
+        "ingredientCount": 3,
+        "estimatedStrength": "medium"
       },
       {
         "name": "French Martini",
         "glass": "martini",
         "category": "Before Dinner Cocktail",
+        "ibaCategory": "New Era Drinks",
         "ingredients": [
           {
             "unit": "cl",
             "amount": 4.5,
-            "ingredient": "Vodka"
+            "ingredient": "Vodka",
+            "amountOz": 1.52
           },
           {
             "unit": "cl",
             "amount": 1.5,
-            "ingredient": "Raspberry liqueur"
+            "ingredient": "Raspberry liqueur",
+            "amountOz": 0.51
           },
           {
             "unit": "cl",
             "amount": 1.5,
-            "ingredient": "Pineapple juice"
+            "ingredient": "Pineapple juice",
+            "amountOz": 0.51
           }
         ],
-        "preparation": "Stir in mixing glass with ice cubes. Strain into chilled cocktail glass. Squeeze oil from lemon peel onto the drink."
+        "garnish": "Lemon peel oil squeezed over the drink",
+        "preparation": "Pour all ingredients into cocktail shaker, shake well with ice, strain into chilled cocktail glass.",
+        "ingredientCount": 3,
+        "estimatedStrength": "medium"
       },
       {
         "name": "Dirty Martini",
         "glass": "martini",
         "category": "Before Dinner Cocktail",
+        "ibaCategory": null,
         "ingredients": [
           {
             "unit": "cl",
             "amount": 6,
-            "ingredient": "Vodka"
+            "ingredient": "Vodka",
+            "amountOz": 2.03
           },
           {
             "unit": "cl",
             "amount": 1,
             "ingredient": "Vermouth",
-            "label": "Dry vermouth"
+            "label": "Dry vermouth",
+            "amountOz": 0.34
           },
           {
             "unit": "cl",
             "amount": 1,
-            "ingredient": "Olive juice"
+            "ingredient": "Olive juice",
+            "amountOz": 0.34
           }
         ],
         "garnish": "Green olive",
-        "preparation": "Stir in mixing glass with ice cubes. Strain into chilled martini glass."
+        "preparation": "Stir in mixing glass with ice cubes. Strain into chilled martini glass.",
+        "ingredientCount": 3,
+        "estimatedStrength": "medium"
       },
       {
         "name": "Dry Martini",
         "glass": "martini",
         "category": "Before Dinner Cocktail",
+        "ibaCategory": "The Unforgettables",
         "ingredients": [
           {
             "unit": "cl",
             "amount": 6,
-            "ingredient": "Gin"
+            "ingredient": "Gin",
+            "amountOz": 2.03
           },
           {
             "unit": "cl",
             "amount": 1,
             "ingredient": "Vermouth",
-            "label": "Dry vermouth"
+            "label": "Dry vermouth",
+            "amountOz": 0.34
           }
         ],
-        "preparation": "Stir in mixing glass with ice cubes. Strain into chilled martini glass. Squeeze oil from lemon peel onto the drink, or garnish with olive."
+        "garnish": "Lemon peel oil squeezed over the drink, or green olives if requested",
+        "preparation": "Pour all ingredients into mixing glass with ice cubes. Stir well. Strain into chilled martini cocktail glass.",
+        "ingredientCount": 2,
+        "estimatedStrength": "medium"
+      },
+      {
+        "name": "Porn Star Martini",
+        "glass": "martini",
+        "category": null,
+        "ibaCategory": "New Era Drinks",
+        "ingredients": [
+          {
+            "unit": "cl",
+            "amount": 5,
+            "ingredient": "Vodka",
+            "label": "Vanilla vodka",
+            "amountOz": 1.69
+          },
+          {
+            "unit": "cl",
+            "amount": 2,
+            "ingredient": "Passion fruit liqueur",
+            "amountOz": 0.68
+          },
+          {
+            "unit": "cl",
+            "amount": 5,
+            "ingredient": "Passion fruit puree",
+            "amountOz": 1.69
+          },
+          {
+            "special": "2 bar spoons vanilla sugar"
+          },
+          {
+            "unit": "cl",
+            "amount": 5,
+            "ingredient": "Champagne",
+            "label": "Served on the side",
+            "amountOz": 1.69
+          }
+        ],
+        "garnish": "Passion fruit cup and sugar",
+        "preparation": "Pour all ingredients into cocktail shaker, shake well with ice, double strain into a large chilled cocktail glass. Accompany with a shot of champagne.",
+        "ingredientCount": 5,
+        "estimatedStrength": "medium"
       }
     ]
   }
