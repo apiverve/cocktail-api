@@ -31,20 +31,22 @@ declare module '@apiverve/cocktail' {
   }
   
   interface Cocktail {
-      name:               null | string;
-      glass:              null | string;
-      category:           null | string;
-      ingredients:        Ingredient[];
-      ingredientCount?:   number | null;
-      estimatedStrength?: null | string;
-      preparation:        null | string;
-      garnish?:           null | string;
+      name:              null | string;
+      glass:             null | string;
+      category:          null | string;
+      ibaCategory:       null | string;
+      ingredients:       Ingredient[];
+      garnish?:          null | string;
+      preparation:       null | string;
+      ingredientCount:   number | null;
+      estimatedStrength: null | string;
   }
   
   interface Ingredient {
       unit?:       Unit | null;
       amount?:     number | null;
       ingredient?: null | string;
+      amountOz?:   number | null;
       label?:      null | string;
       special?:    null | string;
   }
