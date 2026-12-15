@@ -53,20 +53,23 @@ namespace APIVerve.API.CocktailRecipe
         [JsonProperty("category")]
         public string Category { get; set; }
 
+        [JsonProperty("ibaCategory")]
+        public string IbaCategory { get; set; }
+
         [JsonProperty("ingredients")]
         public Ingredient[] Ingredients { get; set; }
+
+        [JsonProperty("garnish")]
+        public string Garnish { get; set; }
+
+        [JsonProperty("preparation")]
+        public string Preparation { get; set; }
 
         [JsonProperty("ingredientCount")]
         public long? IngredientCount { get; set; }
 
         [JsonProperty("estimatedStrength")]
         public string EstimatedStrength { get; set; }
-
-        [JsonProperty("preparation")]
-        public string Preparation { get; set; }
-
-        [JsonProperty("garnish")]
-        public string Garnish { get; set; }
     }
 
     public partial class Ingredient
@@ -79,6 +82,9 @@ namespace APIVerve.API.CocktailRecipe
 
         [JsonProperty("ingredient")]
         public string IngredientIngredient { get; set; }
+
+        [JsonProperty("amountOz")]
+        public double? AmountOz { get; set; }
 
         [JsonProperty("label")]
         public string Label { get; set; }
